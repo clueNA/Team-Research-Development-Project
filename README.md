@@ -14,10 +14,9 @@
 
 ## Hi guys, I have run Rscript for the visualisation, take out time and check if it meets all the standards mentioned in the briefing. I also created a contingency table of loan status by previous loan default history, I will show you guys tomorrow after class.
 
+```r 
 library(tidyverse)
-setwd("C:/TRD")
-
-loans <- read_csv("loan_data.csv", show_col_types = FALSE) %>%
+loans <- read_csv("dataset/loan_data.csv", show_col_types = FALSE) %>%
   mutate(
     default_history = factor(previous_loan_defaults_on_file,
                              levels = c("No", "Yes"),
@@ -81,5 +80,7 @@ fig2 <- ggplot(band_data, aes(x = score_band, y = approval_rate,
 
 print(fig2)
 ggsave("fig2_approval_by_score_band.png", fig2, width = 7, height = 4.4, dpi = 200)
+
+```
 
 
