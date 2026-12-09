@@ -81,6 +81,7 @@ fig2 <- ggplot(band_data, aes(x = score_band, y = approval_rate,
 print(fig2)
 ggsave("fig2_approval_by_score_band.png", fig2, width = 7, height = 4.4, dpi = 200)
 
+# Good Caleb, I've written some codes too. I'll compare with yours when we meet today. Do you have image of your contingency table?
 ```
 
 
