@@ -41,8 +41,8 @@ fig1 <- ggplot(plot_data, aes(x = default_history, y = pct, fill = status)) +
                                format(n, big.mark = ","), ")")),
             position = position_stack(vjust = 0.5),
             colour = "white", fontface = "bold", size = 3.3) +
-  scale_fill_manual(values = c("Approved" = "#2a6fdb",
-                               "Rejected" = "#e0822a")) +
+  scale_fill_manual(values = c("Approved" = "#1b9e77",
+                               "Rejected" = "#c62828")) +
   scale_y_continuous(limits = c(0, 110), breaks = seq(0, 100, 20)) +
   labs(title = "Figure 1. Loan approval status by previous loan default history",
        x = "Previous loan default on file",
@@ -69,8 +69,8 @@ fig2 <- ggplot(band_data, aes(x = score_band, y = approval_rate,
   geom_col(position = position_dodge(width = 0.75), width = 0.7) +
   geom_text(aes(label = paste0(round(approval_rate, 1), "%")),
             position = position_dodge(width = 0.75), vjust = -0.4, size = 3) +
-  scale_fill_manual(values = c("No previous default" = "#2a6fdb",
-                               "Previous default on file" = "#e0822a")) +
+  scale_fill_manual(values = c("No previous default" = "#1b9e77",
+                               "Previous default on file" = "#c62828")) +
   scale_y_continuous(limits = c(0, 80)) +
   labs(title = "Figure 2. Approval rate by credit score band and default history",
        x = "Credit score band (points)",
