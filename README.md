@@ -88,3 +88,4 @@ ggsave("fig2_approval_by_score_band.png", fig2, width = 7, height = 4.4, dpi = 2
 ## So like we agreed in our last meeting, I have posted the full R code file with visualization charts, analysis and tests. Jayanth and Impana please help us do the conclusion and then the final report. Great work so far guys!
 
 ## okay got it.. And the visualization and the charts look good.
+## great work! everything look good and clearly represent the data
