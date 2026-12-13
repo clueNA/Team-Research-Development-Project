@@ -98,4 +98,4 @@ ggsave("fig2_approval_by_score_band.png", fig2, width = 7, height = 4.4, dpi = 2
 ## okay done... the evaluation is committed.. -R
 ## I have sent the conclusion and references check if everything is right.- Jayanth
 
-## Good one guys! We are almost done. I've updated the draft report with the Evaluation, Conclusion and Reference. Please check it out. I will generate the git log lastly, when we are done. It needs to be in the final report. 
+## Good one guys! We are almost done. I've updated the draft report with the Evaluation, Conclusion and Reference and appendix A. Please check it out. I will generate the git log lastly, when we are done. It needs to be in the final report. - Nonso
