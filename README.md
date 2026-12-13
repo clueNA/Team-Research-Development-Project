@@ -93,3 +93,5 @@ ggsave("fig2_approval_by_score_band.png", fig2, width = 7, height = 4.4, dpi = 2
 ## Okay Guys, final stretch! Let's get together again to finalize everything and go through the report together to make sure it all looks right. I'll send the meeting link in the GC soon. -R
 
 ## Thanks Rupanshu, please send the evaluation, and Jayanth please send the conclusion and references you are working on so Impana can round up the report to enable us finalise at the meeting. We have no time anymore.
+
+## okay done... the evaluation is committed.. -R
