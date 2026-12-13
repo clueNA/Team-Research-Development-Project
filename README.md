@@ -89,3 +89,5 @@ ggsave("fig2_approval_by_score_band.png", fig2, width = 7, height = 4.4, dpi = 2
 
 ## okay got it.. And the visualization and the charts look good.
 ## great work! everything look good and clearly represent the data
+
+## Okay Guys, final stretch! Let's get together again to finalize everything and go through the report together to make sure it all looks right. I'll send the meeting link in the GC soon. -R
