@@ -95,3 +95,4 @@ ggsave("fig2_approval_by_score_band.png", fig2, width = 7, height = 4.4, dpi = 2
 ## Thanks Rupanshu, please send the evaluation, and Jayanth please send the conclusion and references you are working on so Impana can round up the report to enable us finalise at the meeting. We have no time anymore.
 
 ## okay done... the evaluation is committed.. -R
+## I have sent the conclusion and references check if everything is right.- Jayanth
